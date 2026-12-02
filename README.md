@@ -47,7 +47,7 @@ El frontend se ejecutará en: `http://localhost:3000`
 ### 4. Variables entorno .env
 DB_HOST=localhost
 DB_USER=root
-DB_PASSWORD=juanca2003
+DB_PASSWORD=tu_contrasena
 DB_NAME=crud_test
 PORT=3001
 
